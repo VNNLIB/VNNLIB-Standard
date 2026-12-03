@@ -7,4 +7,4 @@ See the official [VNNLIB website](https://www.vnnlib.org/) for more details, inc
 
 This repository contains:
 - `document/standard.tex` - the standard document 
-- `grammar.cf` - a formal grammar for VNNLIB queries written in Labelled Backus-Naur Form.
+- `syntax/grammar.cf` - a formal grammar for VNNLIB queries written in Labelled Backus-Naur Form.

@@ -10,15 +10,14 @@ Thanks for your interest in improving the VNNLIB project! This guide explains ho
   ├── grammar.cf          # LBNF grammar for VNNLIB 2
   ├── test.sh             # Test harness for grammar
   ├── tests/              # Test cases
-  └── CONTRIBUTING.md     # This guide
+└── CONTRIBUTING.md     # This guide
 ```
 
 ## Syntax
+The formal syntax of the VNNLIB-2.0 language is located in `syntax/grammar.cf`. This syntax uses the Labelled Backus Neur Formalism (LBNF), which is compiled by BNFC to produce a parser and lexer.
+To compile the grammar, [BNFC](https://hackage.haskell.org/package/BNFC) must be installed
 
-The formal syntax of the VNNLIB language is located in `syntax/grammar.cf`. This syntax uses the Labelled Backus-Naur Formalism (LBNF), which is compiled by BNFC to produce a parser and lexer.
-To compile the grammar, [BNFC](https://hackage.haskell.org/package/BNFC), Alex and Happy must be installed (see `Installing bnfc and dependencies` command in `.github/workflows/` file for the exact command to install these.)
-
-### 1. Enter the Syntax folder
+### 1. Enter the syntax folder
 ```bash
 cd syntax
 ```
@@ -29,7 +28,7 @@ bnfc -d -m grammar.cf && make
 ```
 
 ### 3. Run tests against example queries
-A set of example queries are located in the `test/` folder.
+A set of example queries are located in the `syntax/test/` folder.
 These examples are adapted from the [VNNLIB Benchmarks Repository](https://github.com/VNNLIB/Benchmarks/) or composed manually as valid queries.
 
 To run tests with the Haskell-based parser:
@@ -37,7 +36,7 @@ To run tests with the Haskell-based parser:
 Grammar/Test <path-to-test-file>
 ```
 
-Example `.vnnlib` files live under `test/` (sourced from the VNNLIB Benchmarks repo or hand-written). Run the generated test driver:
+Example `.vnnlib` files live under `syntax/test/` (sourced from the VNNLIB Benchmarks repo or hand-written). Run the generated test driver:
 
 ```bash
 chmod +x test.sh
