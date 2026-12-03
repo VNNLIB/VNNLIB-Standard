@@ -1,8 +1,0 @@
-(vnnlib-version <2.1>)
-
-(declare-network AcasXu
-	(declare-input A real [5] initialized)
-	(declare-output B real [5])
-)
-
-(assert (<= B[3] 0.5))
