@@ -49,7 +49,7 @@ separator nonempty BoolExpr "" ;
 Assert.         Assertion   ::= "(assert" BoolExpr ")" ;
 separator nonempty Assertion "" ;
 
--- A tensor element is a generic scalar variable of type 'Real', or a type defined by ONNX
+-- A tensor element is a generic scalar variable of type 'real', or a type defined by ONNX
 -- https://github.com/onnx/onnx/blob/main/docs/IR.md#tensor-element-types
 DType.          ElementType ::= VariableName ; 
 -- The ONNX name associated with a tensor. Bounded by double quotes
